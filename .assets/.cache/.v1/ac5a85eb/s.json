@@ -1,1 +1,1 @@
-{"run":"48634354787","url":"","port":"","health":"","restarts":23,"up":154,"ts":1796932846,"status":"crashed","err":"[*] Select: [FATAL] EOFError: EOF when reading a line"}
+{"run":"48634354787","url":"","port":"","health":"","restarts":24,"up":161,"ts":1796932853,"status":"crashed","err":"[*] Select: [FATAL] EOFError: EOF when reading a line"}
